@@ -45,6 +45,13 @@ CleanPlate AI moves privacy masking into a single **6.05 MB pure C++17 OpenFX 1.
 | Windows Installer (`.exe`) | `6.05 MB` | [Download .exe](https://cleanplate.valerlabs.com/api/dl?file=exe&pos=gh_readme) (also attached in GitHub Releases) | `25f69e2744d631d5ea028899a6d81d4bcedb1f8d0a0e8c8b0f75f31c58c55ff0` |
 | Portable Auditable OFX (`.zip`) | `8.85 MB` | [Download .zip](https://cleanplate.valerlabs.com/api/dl?file=zip&pos=gh_readme) (also attached in GitHub Releases) | `1546df41bb25ec50259fbbe259f0b068c07aae147b1972f71929aca23f9357f3` |
 
+### Install via Scoop (Windows)
+
+```powershell
+scoop bucket add valerlabs https://github.com/valerlabs/scoop-bucket
+scoop install valerlabs/cleanplate-ai
+```
+
 See [`CHECKSUMS.sha256`](./CHECKSUMS.sha256) and [`SECURITY_AUDIT.md`](./SECURITY_AUDIT.md) for verification instructions, and [`scripts/`](./scripts/) for auditable install/cache-reset scripts.
 
 ## Press & Resources
