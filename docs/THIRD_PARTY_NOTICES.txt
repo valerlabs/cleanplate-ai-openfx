@@ -1,0 +1,30 @@
+================================================================================
+CLEANPLATE AI v1.2 — THIRD-PARTY OPEN-SOURCE LICENSES & NOTICES
+Product:  CleanPlate AI (Offline Optical Privacy OpenFX Plugin for DaVinci Resolve)
+Version:  1.2.1 (Commercial-Clean Standalone C++17 Distribution)
+Licensor: Bin Xu, trading as Valer Labs (https://cleanplate.valerlabs.com)
+================================================================================
+
+CleanPlate AI v1.2 ships as a self-contained native C++17 Win64 binary with
+zero Python, zero Conda, and zero CUDA runtime dependencies. Only permissive,
+commercially clean open-source components are bundled or linked:
+
+1. OpenFX 1.4 API Headers
+   - License: BSD 3-Clause License (The Open Effects Association)
+   - Role:    Native DaVinci Resolve OpenFX 1.4 host-plugin ABI interface.
+
+2. Tencent ncnn Inference Framework
+   - License: BSD 3-Clause License (Tencent)
+   - Role:    Lightweight static C++ neural inference runtime for local face detection.
+
+3. OpenCV Zoo — YuNet Face Detection Model (face_detection_yunet_2023mar)
+   - License: MIT License
+   - Role:    100% offline local bounding-box & landmark detection for optical privacy.
+
+4. NSIS (Nullsoft Scriptable Install System) 3.11
+   - License: zlib/libpng License
+   - Role:    Windows installer and uninstaller packaging.
+
+All bundled components are licensed under permissive BSD-3 / MIT / zlib terms
+compatible with commercial software distribution. No GPL, AGPL, or
+Non-Commercial (NC) weights or libraries are included in CleanPlate AI.

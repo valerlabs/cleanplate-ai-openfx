@@ -1,0 +1,37 @@
+================================================================================
+CLEANPLATE AI — END USER LICENSE AGREEMENT (EULA v1.2)
+Effective Date: December 14, 2026
+Licensor: Bin Xu, trading as Valer Labs ("Valer Labs")
+Product:  CleanPlate AI v1.2 (Native Windows OpenFX 1.4 Plugin for DaVinci Resolve)
+Website:  https://cleanplate.valerlabs.com | Support: support@valerlabs.com
+================================================================================
+
+1. LICENSE GRANT
+Valer Labs grants you a non-exclusive, non-transferable, perpetual license for
+the purchased major version (v1.x) of CleanPlate AI for commercial and personal
+video production inside DaVinci Resolve (Free or Studio, Windows 64-bit),
+according to the seat tier purchased (Solo 1-Seat or Studio 3-Seat).
+
+2. FREE DEMO MODE (NO SIGNUP REQUIRED)
+You may install and evaluate the unactivated Demo build indefinitely at full
+4K resolution. Demo output embeds a subtle preview watermark until unlocked
+with a valid offline license key inside the OpenFX panel.
+
+3. 100% LOCAL OFFLINE EXECUTION & PRIVACY (NDA SAFE)
+All video frames, face detection, tracking, and optical rendering execute
+strictly locally on your Windows workstation. CleanPlate AI makes zero
+outbound network connections and never uploads media or telemetry.
+
+4. REFUNDS
+Commercial licenses include an unconditional 14-day full refund policy from
+the date of purchase. Request a refund anytime within 14 days by emailing
+support@valerlabs.com with your order reference.
+
+5. RESTRICTIONS & DISCLAIMER
+You may not reverse-engineer, redistribute, resell, or bypass license checks
+of the compiled binaries. The software is provided "AS IS" without warranties
+beyond statutory consumer rights; Valer Labs' aggregate liability shall not
+exceed the license fee paid.
+
+6. UPDATES & SUPPORT
+All v1.x minor updates and maintenance builds are included free of charge.
